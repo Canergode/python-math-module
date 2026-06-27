@@ -1,0 +1,18 @@
+import math 
+
+# floor() - Rounds down to nearest integer
+print(math.floor(4.9))  # Output: 4
+
+# ceil() - Rounds up to nearest integer
+print(math.ceil(-4.9))  # Output: -4
+
+# sqrt() - Square root
+print(math.sqrt(4))  # Output: 2.0
+
+# pow() - Exponentiation (base, exponent)
+print(math.pow(2, 3))  # Output: 8.0
+
+# log() - Logarithm 
+print(math.log(8, 2))  # log base 2 of 8 = 3.0
+print(math.log(100))  # Natural log (ln) of 100
+print(math.log10(1000))  # log base 10 of 1000 = 3.0
